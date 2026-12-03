@@ -1,0 +1,17 @@
+{
+  "id": "moonraker-printer",
+  "name": "3D printer",
+  "version": "1.1.0",
+  "description": "A Klipper printer through Moonraker: progress, temperatures, the model and the webcam. Read-only.",
+  "icon": "print",
+  "api": 1,
+  "run": {
+    "any": ["python3", "server.py"],
+    "windows-x64": ["python", "server.py"]
+  },
+  "manifest": "/deck",
+  "settings": [
+    {"key": "moonraker", "title": "Moonraker address", "default": "http://localhost:7125", "description": "Where Moonraker answers, for example http://printer.local:7125"},
+    {"key": "webcam", "title": "Webcam snapshot address", "default": "", "description": "Empty: Mainsail's webcam on the printer. none: no webcam widget"}
+  ]
+}
